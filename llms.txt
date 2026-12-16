@@ -1,0 +1,38 @@
+# fast.ai 创始人教你深度学习（Practical Deep Learning 图解版）
+
+> fast.ai《Practical Deep Learning for Coders》的零基础中文图解教程。Part 1 精华重组为 14 节课，58 张术语白话卡，71 道自测题，单文件 HTML，双端适配，离线可用。
+
+- **在线阅读**: https://laowang-ai-xbb.github.io/fastai-illustrated-zh/
+- **原作**: https://course.fast.ai/
+- **作者**: 老王AI瞎bb (https://github.com/laowang-ai-xbb)
+- **协议**: MIT（原作署名归 fast.ai / Jeremy Howard / Rachel Thomas）
+- **语言**: 简体中文
+- **难度**: 零基础，高中数学够用，不要求编程经验
+
+## 课程结构
+
+### 起步 · 从零上手
+- c0 先说人话：深度学习到底能干嘛
+- c1 五分钟造出你的第一个 AI 模型
+- c2 让模型上线：把 AI 装进网页
+- c3 别只看准确率：看清模型错在哪
+
+### 内核 · 原理与动手
+- c4 拆开模型看看：参数、层与权重
+- c5 让机器自己学：损失与梯度下降
+- c6 算得快的关键：矩阵乘法与 GPU
+- c7 不看框架，从零手写一个模型
+
+### 利器 · 各种任务
+- c8 表格数据的王者：决策树与随机森林
+- c9 教你做推荐：协同过滤与 Embedding
+- c10 让电脑真的「看见」：卷积网络 CNN
+- c11 让电脑读懂文字：自然语言处理 NLP
+
+### 收尾 · 责任与路线
+- c12 能力越大责任越大：数据伦理
+- c13 学完去哪：路线图与进阶地图
+
+## 核心概念
+
+deep learning（深度学习）, transfer learning（迁移学习）, pretrained model（预训练模型）, fine-tuning（微调）, data augmentation（数据增强）, confusion matrix（混淆矩阵）, top losses（损失最大的样本）, loss function（损失函数）, gradient descent（梯度下降）, learning rate（学习率）, backpropagation（反向传播）, overfitting（过拟合）, weight decay（权重衰减）, validation set（校验集）, tensor（张量）, matrix multiplication（矩阵乘法）, broadcasting（广播）, GPU, decision tree（决策树）, random forest（随机森林）, bagging, feature importance（特征重要性）, collaborative filtering（协同过滤）, latent factors（潜因子）, embedding, dot product（点积）, PCA, convolution（卷积）, filter/kernel（滤镜/卷积核）, pooling（池化）, dropout, CNN, NLP, word embedding（词嵌入）, Transformer, Hugging Face, Gradio, HF Spaces, deployment（部署）, data bias（数据偏见）, data ethics（数据伦理）, data minimization（数据最小化）, top-down（自上而下）
