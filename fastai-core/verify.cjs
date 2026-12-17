@@ -1,7 +1,7 @@
 /* fast.ai 深度学习图解教程回归：node fastai-core/verify.cjs */
 const fs = require('fs');
 const path = require('path');
-const { JSDOM } = require('C:/Users/user1/AppData/Local/Temp/regtest/node_modules/jsdom');
+const { JSDOM } = require('jsdom');
 
 const ROOT = path.join(__dirname, '..');
 const HTML = fs.readFileSync(path.join(ROOT, 'fastai-深度学习零基础图解教程.html'), 'utf8');
